@@ -1,0 +1,39 @@
+# Hi, I'm Davide Mastromatteo
+
+**Computer engineer · MSc student in Cybersecurity and Artificial Intelligence** · Cagliari, Italy
+
+I'm finishing my Master's degree in Computer Engineering, Cybersecurity and Artificial Intelligence at the University of Cagliari. I've studied computer science since high school, and I'm looking for my first role in cybersecurity, where I can put what I've learned to work and keep growing.
+
+🔎 **Open to:** internships and junior positions in cybersecurity.
+
+## What I work on
+
+- **Web security.** How web applications get attacked, and how to build them so they hold up.
+- **Medical device security.** My bachelor's thesis studied the cybersecurity of implantable cardiac pacemakers, where a security flaw is also a risk to the patient's safety.
+
+## Education
+
+| Degree | Institution |
+| --- | --- |
+| **MSc in Computer Engineering, Cybersecurity and Artificial Intelligence** *(in progress, taught in English)* | University of Cagliari, Faculty of Engineering and Architecture |
+| **BSc in Electronic, Computer and Telecommunications Engineering**<br>Thesis: *Cybersecurity of implantable cardiac pacemakers* | University of Cagliari |
+| **High school diploma, computer science track** | |
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Projects
+
+I'm publishing the projects from my Master's degree here, each one tested and documented. The pinned repositories below are the best place to start.
+
+<!--
+## Contact
+- LinkedIn: ...
+- Email: ...
+-->
