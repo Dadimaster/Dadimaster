@@ -30,7 +30,11 @@ I'm finishing my Master's degree in Computer Engineering, Cybersecurity and Arti
 
 ## Projects
 
-I'm publishing the projects from my Master's degree here, each one tested and documented. The pinned repositories below are the best place to start.
+Projects from my Master's degree, each one tested and documented:
+
+- **[temporary-file-sharing-tor](https://github.com/Dadimaster/temporary-file-sharing-tor)**: share a file once through a temporary Tor onion service, with token authentication, a SHA-256 integrity check and automatic cleanup.
+- **[malicious-url-classification](https://github.com/Dadimaster/malicious-url-classification)**: classifying URLs as benign, defacement, phishing or malware with character TF-IDF and a linear SVM (93.5% test accuracy).
+- **[8-puzzle-search](https://github.com/Dadimaster/8-puzzle-search)**: ten uninformed and informed search algorithms compared on the 8-puzzle, with an exhaustive admissibility check of the heuristics.
 
 ## Contact
 
