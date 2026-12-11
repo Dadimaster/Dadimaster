@@ -32,8 +32,7 @@ I'm finishing my Master's degree in Computer Engineering, Cybersecurity and Arti
 
 I'm publishing the projects from my Master's degree here, each one tested and documented. The pinned repositories below are the best place to start.
 
-<!--
 ## Contact
-- LinkedIn: ...
-- Email: ...
--->
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davide%20Mastromatteo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davide-mastromatteo-86a249390/)
+[![Email](https://img.shields.io/badge/Email-davidemastromatteo.uni%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:davidemastromatteo.uni@gmail.com)
